@@ -1,0 +1,9 @@
+stages:
+  train_model:
+    cmd: python src/train.py
+    deps:
+    - data/data.csv
+    - src/params.yaml
+    - src/train.py
+    outs:
+    - reports/report.csv
